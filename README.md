@@ -22,7 +22,6 @@ Dataset Size:
 1. Linear Regression
 2. Decision Tree Regressor
 # Project Structure
-
 ```text
 data/student.csv
 src/data_preprocessing.py
@@ -40,24 +39,16 @@ pip install -r requirements.txt
 ```bash
 python data_preprocessing.py
 ```
-
 ## Evaluation Metrics
-
 * Mean Absolute Error (MAE)
 * R² Score
-
 ## Key Findings
-
 * Attendance positively impacts student performance.
 * Students who study regularly tend to achieve higher marks.
 * Machine Learning models can effectively predict student marks.
-
 ## Recommendations
-
 * Maintain attendance above 85%.
 * Encourage regular study habits.
 * Provide support to low-performing students.
-
 ## Conclusion
-
 This project demonstrates how Data Science and Machine Learning can be used to predict student performance and support data-driven decision-making in education.
